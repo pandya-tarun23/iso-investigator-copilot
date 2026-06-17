@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# Streamlit cache
+.streamlit/
+
+# ChromaDB persistence (if added later)
+chroma_payments_db/
+
+# XSD schemas — SWIFT CBPR+ schemas are licensed material; do NOT commit them.
+# Drop your own copy into xsd/ locally; the app reads XSD_DIR from the environment.
+# See README — "XSD Validation" section.
+xsd/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Superseded local copies
+backup/

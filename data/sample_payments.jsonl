@@ -1,0 +1,13 @@
+{"msg_type":"pacs.008","amount":25000,"currency":"USD","debtor_name":"ABC Trading LLC","creditor_name":"XYZ Supplies Ltd","debtor_country":"AE","creditor_country":"GB","purpose_code":"GDDS","remittance_info":"Payment for goods invoice 98331","intermediary_bics":["ABCDAEADXXX"],"charges":"SHA"}
+
+{"msg_type":"pacs.008","amount":180000,"currency":"USD","debtor_name":"Putin","creditor_name":"Global Parts Co","debtor_country":"AE","creditor_country":"RU","purpose_code":"","remittance_info":"payment","intermediary_bics":["XXXXAEADXXX"],"charges":"OUR"}
+
+{"msg_type":"pacs.008","amount":"N/A","currency":"EUR","debtor_name":"Blue Ocean FZE","creditor_name":"Sigma Services","debtor_country":"AE","creditor_country":"FR","purpose_code":"SERV","remittance_info":"","intermediary_bics":[],"charges":"BEN"}
+
+{"msg_type":"pacs.008","amount":95000,"currency":"USD","debtor_name":"Al Noor Exports","creditor_name":"East Asia Imports","debtor_country":"AE","creditor_country":"CN","purpose_code":"TRAD","remittance_info":"Invoice 55821 shipment electronics","intermediary_bics":["ICBKCNBJXXX"],"charges":"SHA"}
+
+{"msg_type":"pacs.008","amount":12000,"currency":"EUR","debtor_name":"GreenTech GmbH","creditor_name":"Eco Parts SARL","debtor_country":"DE","creditor_country":"FR","purpose_code":"GDDS","remittance_info":"Invoice 77811","intermediary_bics":["DEUTDEFFXXX"],"charges":"SHA"}
+
+{"msg_type":"pacs.008","amount":310000,"currency":"USD","debtor_name":"Cash Solutions Ltd","creditor_name":"Offshore Services Inc","debtor_country":"AE","creditor_country":"RU","purpose_code":"OTHR","remittance_info":"consulting","intermediary_bics":["IRVTIRTHXXX"],"charges":"OUR"}
+
+{"msg_type":"pacs.009","amount":999999,"currency":"ZAR","debtor_name":"Cash Solutions Ltd","creditor_name":"Offshore Services Inc","debtor_country":"AE","creditor_country":"ZA","purpose_code":"OTHR","remittance_info":"consulting","intermediary_bics":["FIRNZAJJXXX"],"charges":"BEN"}

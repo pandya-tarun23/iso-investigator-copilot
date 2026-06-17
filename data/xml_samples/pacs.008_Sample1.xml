@@ -1,0 +1,18 @@
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <FIToFICstmrCdtTrf>
+    <CdtTrfTxInf>
+      <IntrBkSttlmAmt Ccy="USD">180000</IntrBkSttlmAmt>
+      <ChrgBr>OUR</ChrgBr>
+      <Dbtr>
+        <Nm>ABC Trading LLC</Nm>
+        <PstlAdr><Ctry>AE</Ctry></PstlAdr>
+      </Dbtr>
+      <Cdtr>
+        <Nm>Global Parts Co</Nm>
+        <PstlAdr><Ctry>RU</Ctry></PstlAdr>
+      </Cdtr>
+      <Purp><Cd>COMM</Cd></Purp>
+      <RmtInf><Ustrd>payment</Ustrd></RmtInf>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

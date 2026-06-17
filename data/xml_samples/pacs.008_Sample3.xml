@@ -1,0 +1,99 @@
+ <RequestPayload xmlns:pacs="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <AppHdr xmlns:head="urn:iso:std:iso:20022:tech:xsd:head.001.001.02">
+    <Fr>
+      <FIId>
+        <FinInstnId>
+          <BICFI>BNMXMXMM</BICFI>
+        </FinInstnId>
+      </FIId>
+    </Fr>
+    <To>
+      <FIId>
+        <FinInstnId>
+          <BICFI>PDKCHR2X</BICFI>
+        </FinInstnId>
+      </FIId>
+    </To>
+    <BizMsgIdr>pacs8bizmsgidr01</BizMsgIdr>
+    <MsgDefIdr>pacs.008.001.08</MsgDefIdr>
+    <BizSvc>swift.cbprplus.03</BizSvc>
+    <CreDt>2021-05-24T10:13:41.00-06:00</CreDt>
+  </AppHdr>
+  <Document xmlns:pacs="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+    <FIToFICstmrCdtTrf>
+      <GrpHdr>
+        <MsgId>pacs8bizmsgidr01</MsgId>
+        <CreDtTm>2021-05-24T10:13:41.00-06:00</CreDtTm>
+        <NbOfTxs>1</NbOfTxs>
+        <SttlmInf>
+          <SttlmMtd>COVE</SttlmMtd>
+          <InstgRmbrsmntAgt>
+            <FinInstnId>
+              <BICFI>BOFAUS3N</BICFI>
+            </FinInstnId>
+          </InstgRmbrsmntAgt>
+        </SttlmInf>
+      </GrpHdr>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>pacs8bizmsgidr01</InstrId>
+          <EndToEndId>pacs008EndToEndId-001</EndToEndId>
+          <UETR>8a562c67-ca16-48ba-b074-65581be6f001</UETR>
+        </PmtId>
+        <IntrBkSttlmAmt Ccy="HRK">1500000</IntrBkSttlmAmt>
+        <IntrBkSttlmDt>2021-05-24</IntrBkSttlmDt>
+        <ChrgBr>DEBT</ChrgBr>
+        <InstgAgt>
+          <FinInstnId>
+            <BICFI>BNMXMXMM</BICFI>
+          </FinInstnId>
+        </InstgAgt>
+        <InstdAgt>
+          <FinInstnId>
+            <BICFI>PDKCHR2X</BICFI>
+          </FinInstnId>
+        </InstdAgt>
+        <Dbtr>
+          <Nm>M Spares</Nm>
+          <PstlAdr>
+            <StrtNm>Tequila Street</StrtNm>
+            <TwnNm>Mexico City</TwnNm>
+            <Ctry>MX</Ctry>
+          </PstlAdr>
+        </Dbtr>
+        <DbtrAcct>
+          <Id>
+            <Othr>
+              <Id>14785236</Id>
+            </Othr>
+          </Id>
+        </DbtrAcct>
+        <DbtrAgt>
+          <FinInstnId>
+            <BICFI>BNMXMXMM</BICFI>
+          </FinInstnId>
+        </DbtrAgt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>PDKCHR2X</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Rimac</Nm>
+          <PstlAdr>
+            <StrtNm>Ljublijanska 7</StrtNm>
+            <TwnNm>Sveta Nedekja</TwnNm>
+            <Ctry>HR</Ctry>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>96328742</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+      </CdtTrfTxInf>
+    </FIToFICstmrCdtTrf>
+  </Document>
+</RequestPayload>

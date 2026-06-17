@@ -1,0 +1,93 @@
+<Envelope xmlns="urn:swift:xsd:envelope" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:swift:xsd:envelope \\be-file02\Group\Standards\Messaging\CBPR+Schemas\Feb24Schemas_Core\Translator_envelope_core.xsd">
+  <AppHdr xmlns:head="urn:iso:std:iso:20022:tech:xsd:head.001.001.02">
+    <Fr>
+      <FIId>
+        <FinInstnId>
+          <BICFI>ABNANL2A</BICFI>
+        </FinInstnId>
+      </FIId>
+    </Fr>
+    <To>
+      <FIId>
+        <FinInstnId>
+          <BICFI>KREDBEBB</BICFI>
+        </FinInstnId>
+      </FIId>
+    </To>
+    <BizMsgIdr>pcs008bzmsgidr-1</BizMsgIdr>
+    <MsgDefIdr>pacs.008.001.08</MsgDefIdr>
+    <BizSvc>swift.cbprplus.03</BizSvc>
+    <CreDt>2022-10-20T10:35:00+01:00</CreDt>
+  </AppHdr>
+  <Document xmlns:pacs="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+    <FIToFICstmrCdtTrf>
+      <GrpHdr>
+        <MsgId>pcs008bzmsgidr-1</MsgId>
+        <CreDtTm>2022-10-20T10:35:00+01:00</CreDtTm>
+        <NbOfTxs>1</NbOfTxs>
+        <SttlmInf>
+          <SttlmMtd>INDA</SttlmMtd>
+        </SttlmInf>
+      </GrpHdr>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>pcs008bzmsgidr-1</InstrId>
+          <EndToEndId>E2E04044506271305</EndToEndId>
+          <UETR>174c245f-2682-4291-ad67-2a41e530cd27</UETR>
+        </PmtId>
+        <IntrBkSttlmAmt Ccy="EUR">2500000</IntrBkSttlmAmt>
+        <IntrBkSttlmDt>2022-10-20</IntrBkSttlmDt>
+        <ChrgBr>DEBT</ChrgBr>
+        <InstgAgt>
+          <FinInstnId>
+            <BICFI>ABNANL2A</BICFI>
+          </FinInstnId>
+        </InstgAgt>
+        <InstdAgt>
+          <FinInstnId>
+            <BICFI>KREDBEBB</BICFI>
+          </FinInstnId>
+        </InstdAgt>
+        <Dbtr>
+          <Id>
+            <OrgId>
+              <AnyBIC>SABMGB2L</AnyBIC>
+            </OrgId>
+          </Id>
+        </Dbtr>
+        <DbtrAcct>
+          <Id>
+            <Othr>
+              <Id>25698745</Id>
+            </Othr>
+          </Id>
+        </DbtrAcct>
+        <DbtrAgt>
+          <FinInstnId>
+            <BICFI>ABNANL2A</BICFI>
+          </FinInstnId>
+        </DbtrAgt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>KREDBEBB</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Ardent Finance</Nm>
+          <PstlAdr>
+            <StrtNm>Rue Saint Exupery</StrtNm>
+            <TwnNm> 17/13 4460 GRACE-HOLLOGNE</TwnNm>
+            <Ctry>BG</Ctry>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>65479512</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+      </CdtTrfTxInf>
+    </FIToFICstmrCdtTrf>
+  </Document>
+</Envelope>
